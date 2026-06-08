@@ -1,0 +1,26 @@
+BotAI — Backend Notes
+
+Overview:
+Today I started building the backend for BotAI, an assistant designed to provide conversational AI features for integrations and services.
+
+Goals:
+- Provide a stable HTTP API for conversational interactions
+- Support integrations with messaging platforms (Slack, Discord, Telegram)
+- Enable local development and automated testing
+
+Initial Tech Ideas:
+- Language: Python (FastAPI) or Node.js (Express)
+- Storage: PostgreSQL or MongoDB for state and logs
+- Auth: API keys / OAuth for integrations
+
+Quickstart (developer):
+1. Create a virtual environment or install Node dependencies
+2. Start the dev server (README will include exact commands)
+
+Immediate Next Steps:
+- Scaffold project layout: api/, services/, models/, tests/
+- Add a simple health/ping endpoint and unit tests
+- Add environment config and README with setup instructions
+
+Notes:
+Keep iterations small. Add CI and linting early.
